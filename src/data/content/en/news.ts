@@ -5,9 +5,48 @@
 import type { NewsItem } from '@/features/news/types';
 
 /** Date of the last content check (tool cards and news). */
-export const CONTENT_VERIFIED_AT = '2026-11-17';
+export const CONTENT_VERIFIED_AT = '2026-11-23';
 
 export const newsItems: NewsItem[] = [
+  {
+    id: '2026-11-17-gpt-6-2',
+    date: '2026-11-17',
+    kind: 'launch',
+    title: 'OpenAI unveils GPT-6.2 Astra and GPT-6.2 Sol',
+    summary:
+      'Two new models: Astra is the most powerful, for complex projects; Sol is faster and cheaper, for everyday work. According to OpenAI they give better results with shorter answers, especially for code and documents. Available to Plus, Pro, Enterprise and Edu subscribers.',
+    toolIds: ['chatgpt'],
+    source: {
+      name: 'OpenAI',
+      url: 'https://openai.com/index/introducing-gpt-6-2-astra-sol/',
+    },
+  },
+  {
+    id: '2026-11-17-gemini-gems-skills',
+    date: '2026-11-17',
+    kind: 'change',
+    title: 'Gemini: Gems become skills',
+    summary:
+      'For personal Google accounts, Gems (custom assistants) were automatically turned into skills and are now read-only. Gems will be removed on 17 December 2026. For work and school accounts the switch is planned for 2027.',
+    toolIds: ['gemini'],
+    source: {
+      name: 'Google – Gemini Help Center',
+      url: 'https://support.google.com/gemini/answer/18560919?hl=en',
+    },
+  },
+  {
+    id: '2026-11-17-office-in-copilot',
+    date: '2026-11-17',
+    kind: 'change',
+    title: 'Word, Excel and PowerPoint inside Copilot',
+    summary:
+      'At its Ignite conference Microsoft made “Office in Copilot” available to all business customers: you can create and edit Word, Excel and PowerPoint files directly in the Copilot app. The new Home screen, which brings chat and tasks together, is also available.',
+    toolIds: ['copilot'],
+    source: {
+      name: 'Microsoft Copilot Blog',
+      url: 'https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/',
+    },
+  },
   {
     id: '2026-10-27-chatgpt-icloud',
     date: '2026-10-27',
@@ -19,6 +58,19 @@ export const newsItems: NewsItem[] = [
     source: {
       name: 'OpenAI – release notes',
       url: 'https://help.openai.com/en/articles/6825453-chatgpt-release-notes',
+    },
+  },
+  {
+    id: '2026-10-21-claude-duet',
+    date: '2026-10-21',
+    kind: 'launch',
+    title: 'Anthropic unveils Claude Duet',
+    summary:
+      'An app with an agent that works on its own in the background, keeps you updated on tasks and asks for permission before sending, paying, signing or deleting anything. It is in preview, US only, for Pro, Max and Ultra subscribers via a waitlist.',
+    toolIds: ['claude'],
+    source: {
+      name: 'Anthropic – Claude',
+      url: 'https://claude.com/resources/articles/claude-duet',
     },
   },
   {
@@ -58,6 +110,19 @@ export const newsItems: NewsItem[] = [
     source: {
       name: 'TechCrunch',
       url: 'https://techcrunch.com/2026/09/22/anthropic-releases-opus-5-5-with-lower-prices-and-fable-level-performance/',
+    },
+  },
+  {
+    id: '2026-09-11-custom-gpt-retirement',
+    date: '2026-09-11',
+    kind: 'closure',
+    title: 'ChatGPT retires custom GPTs',
+    summary:
+      'OpenAI announced that custom GPTs will stop working on 11 December 2026. Plugins take their place: the GPT instructions become a skill and connected apps remain available. Custom actions have to be rebuilt.',
+    toolIds: ['chatgpt'],
+    source: {
+      name: 'OpenAI – Help Center',
+      url: 'https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq',
     },
   },
   {

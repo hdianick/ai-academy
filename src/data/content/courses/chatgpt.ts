@@ -688,7 +688,7 @@ export const chatgptCourse = defineCourse({
           theory: [
             theory('Dal prompt allo strumento', [
               'Se fai spesso la stessa attività (rispondere a recensioni, scrivere schede prodotto, preparare preventivi), il prompt che funziona meglio è un patrimonio: salvalo e riusalo invece di riscriverlo ogni volta.',
-              'Il passo successivo è creare un assistente personalizzato: in ChatGPT si chiamano GPT, altri servizi hanno funzioni simili. Contiene istruzioni fisse, file di riferimento e talvolta strumenti collegati; chi lo usa inserisce solo i dati variabili.',
+              'Il passo successivo è creare un assistente personalizzato: in ChatGPT oggi si creano con i plugin (i vecchi GPT personalizzati vengono ritirati l’11 dicembre 2026), in Gemini si chiamano skill e altri servizi hanno funzioni simili. Contiene istruzioni fisse, file di riferimento e talvolta strumenti collegati; chi lo usa inserisce solo i dati variabili.',
             ]),
             theory(
               'Cosa mettere in un assistente su misura',

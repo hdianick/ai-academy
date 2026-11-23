@@ -25,7 +25,7 @@ export const demoTools: AiTool[] = [
       'Analisi di file, PDF e fogli di calcolo',
       'Generazione e modifica di immagini',
       'Ricerca web con fonti',
-      'Assistenti personalizzati (GPT) e progetti',
+      'Progetti e plugin su misura (i GPT personalizzati vengono ritirati l’11 dicembre 2026)',
     ],
     difficulty: 'beginner',
     useCases: [
@@ -91,6 +91,7 @@ export const demoTools: AiTool[] = [
       'Analisi di immagini, documenti e video',
       'Ricerca approfondita su più fonti',
       'Generazione e modifica di immagini',
+      'Skill: assistenti su misura con istruzioni fisse (hanno sostituito i Gem)',
     ],
     difficulty: 'beginner',
     useCases: [

@@ -699,7 +699,7 @@ export const chatgptCourse = defineCourse({
           theory: [
             theory('From prompt to tool', [
               'If you often do the same task (replying to reviews, writing product pages, preparing quotes), the prompt that works best is an asset: save it and reuse it instead of rewriting it each time.',
-              'The next step is to create a custom assistant: in ChatGPT they are called GPTs, other services have similar features. It holds fixed instructions, reference files and sometimes connected tools; whoever uses it only enters the variable data.',
+              'The next step is to create a custom assistant: in ChatGPT you now build them with plugins (the old custom GPTs are retired on 11 December 2026), in Gemini they are called skills and other services have similar features. It holds fixed instructions, reference files and sometimes connected tools; whoever uses it only enters the variable data.',
             ]),
             theory(
               'What to put in a custom assistant',

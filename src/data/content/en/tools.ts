@@ -23,7 +23,7 @@ export const demoTools: AiTool[] = [
       'Analysis of files, PDFs and spreadsheets',
       'Image generation and editing',
       'Web search with sources',
-      'Custom assistants (GPTs) and projects',
+      'Projects and custom plugins (custom GPTs are retired on 11 December 2026)',
     ],
     difficulty: 'beginner',
     useCases: [
@@ -89,6 +89,7 @@ export const demoTools: AiTool[] = [
       'Analysis of images, documents and videos',
       'In-depth research across many sources',
       'Image generation and editing',
+      'Skills: custom assistants with fixed instructions (they replaced Gems)',
     ],
     difficulty: 'beginner',
     useCases: [
