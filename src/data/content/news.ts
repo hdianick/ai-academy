@@ -6,9 +6,61 @@
 import type { NewsItem } from '@/features/news/types';
 
 /** Data dell'ultimo controllo dei contenuti (schede strumenti e novità). */
-export const CONTENT_VERIFIED_AT = '2026-11-23';
+export const CONTENT_VERIFIED_AT = '2026-11-30';
 
 export const newsItems: NewsItem[] = [
+  {
+    id: '2026-11-24-claude-app-artifacts',
+    date: '2026-11-24',
+    kind: 'change',
+    title: 'Claude: artifact installabili come app e file dalle app collegate',
+    summary:
+      'Le creazioni di Claude (artifact) si possono installare come app su Mac e Windows, in versione di prova. Sempre in prova, Claude può inviare e prendere file dalle app collegate: subito per Pro, Max e Ultra; per Team ed Enterprise solo se l’amministratore lo attiva. Il riepilogo mensile non è più in prova.',
+    toolIds: ['claude'],
+    source: {
+      name: 'Anthropic – note di rilascio di Claude',
+      url: 'https://support.claude.com/en/articles/12138966-release-notes',
+    },
+  },
+  {
+    id: '2026-11-20-claude-computer-use-teams',
+    date: '2026-11-20',
+    kind: 'change',
+    title: 'Claude può usare il computer anche nei piani aziendali',
+    summary:
+      'La funzione con cui Claude usa il computer al posto tuo (aprire app, cliccare, compilare) arriva in prova anche per i piani Team ed Enterprise, con un rilascio graduale. Nello stesso giorno è partita una nuova grafica dell’app per telefono, a cominciare da iPhone.',
+    toolIds: ['claude'],
+    source: {
+      name: 'Anthropic – note di rilascio di Claude',
+      url: 'https://support.claude.com/en/articles/12138966-release-notes',
+    },
+  },
+  {
+    id: '2026-11-19-gemini-mac-computer-use',
+    date: '2026-11-19',
+    kind: 'change',
+    title: 'Gemini sul Mac può usare le app al posto tuo',
+    summary:
+      'Nell’app Gemini per Mac arriva l’uso del computer: Gemini svolge compiti nelle app che scegli tu, in una finestra separata che puoi seguire, e chiede conferma per le azioni importanti. Per ora solo negli Stati Uniti, in inglese, con i piani AI Plus, Pro e Ultra e un Mac con chip Apple.',
+    toolIds: ['gemini'],
+    source: {
+      name: 'Google – blog ufficiale',
+      url: 'https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/',
+    },
+  },
+  {
+    id: '2026-11-18-gemini-4-neon',
+    date: '2026-11-18',
+    kind: 'launch',
+    title: 'Google presenta Gemini 4 Neon',
+    summary:
+      'È un nuovo modello di Google, disponibile da subito nell’app Gemini per gli abbonati AI Pro e Ultra (si sceglie dal menu dei modelli), per le aziende e per gli sviluppatori. Può lavorare su testi molto lunghi, fino a circa un milione di token.',
+    toolIds: ['gemini'],
+    source: {
+      name: 'Google – blog ufficiale',
+      url: 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/',
+    },
+  },
   {
     id: '2026-11-17-gpt-6-2',
     date: '2026-11-17',

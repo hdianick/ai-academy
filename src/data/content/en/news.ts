@@ -5,9 +5,61 @@
 import type { NewsItem } from '@/features/news/types';
 
 /** Date of the last content check (tool cards and news). */
-export const CONTENT_VERIFIED_AT = '2026-11-23';
+export const CONTENT_VERIFIED_AT = '2026-11-30';
 
 export const newsItems: NewsItem[] = [
+  {
+    id: '2026-11-24-claude-app-artifacts',
+    date: '2026-11-24',
+    kind: 'change',
+    title: 'Claude: install artifacts as apps and use files from connected apps',
+    summary:
+      'Things Claude creates (artifacts) can now be installed as apps on Mac and Windows, as a beta. Also in beta, Claude can send files to and save files from connected apps: available now for Pro, Max and Ultra; for Team and Enterprise only if an admin turns it on. The monthly recap is now out of beta.',
+    toolIds: ['claude'],
+    source: {
+      name: 'Anthropic – Claude release notes',
+      url: 'https://support.claude.com/en/articles/12138966-release-notes',
+    },
+  },
+  {
+    id: '2026-11-20-claude-computer-use-teams',
+    date: '2026-11-20',
+    kind: 'change',
+    title: 'Claude can use the computer on business plans too',
+    summary:
+      'The feature that lets Claude use the computer for you (opening apps, clicking, filling in forms) is coming as a beta to Team and Enterprise plans, rolling out gradually. On the same day a new look for the phone app started rolling out, beginning with iPhone.',
+    toolIds: ['claude'],
+    source: {
+      name: 'Anthropic – Claude release notes',
+      url: 'https://support.claude.com/en/articles/12138966-release-notes',
+    },
+  },
+  {
+    id: '2026-11-19-gemini-mac-computer-use',
+    date: '2026-11-19',
+    kind: 'change',
+    title: 'Gemini on Mac can use apps for you',
+    summary:
+      'The Gemini app for Mac gets computer use: Gemini carries out tasks in the apps you choose, in a separate window you can watch, and asks for approval before important actions. For now only in the US, in English, on AI Plus, Pro and Ultra plans and a Mac with Apple silicon.',
+    toolIds: ['gemini'],
+    source: {
+      name: 'Google – official blog',
+      url: 'https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/',
+    },
+  },
+  {
+    id: '2026-11-18-gemini-4-neon',
+    date: '2026-11-18',
+    kind: 'launch',
+    title: 'Google unveils Gemini 4 Neon',
+    summary:
+      'A new Google model, available right away in the Gemini app for AI Pro and Ultra subscribers (pick it from the model menu), for businesses and for developers. It can work on very long texts, up to about one million tokens.',
+    toolIds: ['gemini'],
+    source: {
+      name: 'Google – official blog',
+      url: 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/',
+    },
+  },
   {
     id: '2026-11-17-gpt-6-2',
     date: '2026-11-17',
